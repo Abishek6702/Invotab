@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import logo from "../assets/logo_main.png";
+import logo from "../assets/Logo_Main.png";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import {
   BaggageClaim,
