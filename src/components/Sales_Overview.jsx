@@ -1,5 +1,5 @@
 import React from "react";
-import sales from "../assets/sales.svg";
+import sales from "../assets/Sales.svg";
 import revenue from "../assets/Revenue.svg";
 import profit from "../assets/Profit.svg";
 import cost from "../assets/Cost.svg";
