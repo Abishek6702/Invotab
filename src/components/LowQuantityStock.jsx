@@ -1,6 +1,6 @@
 import React from "react";
-import product1 from "../assets/Product1.svg";
-import product2 from "../assets/Product2.svg";
+import product1 from "../assets/product1.svg";
+import product2 from "../assets/product2.svg";
 
 const products = [
   {
